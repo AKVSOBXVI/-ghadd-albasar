@@ -2,4 +2,6 @@
   uses: android-actions/setup-android@v3
   with:
     packages: |
-      tools
+      platform-tools
+      platforms;android-36
+      build-tools;36.0.0
